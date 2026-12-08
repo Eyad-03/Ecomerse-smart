@@ -1,0 +1,317 @@
+about.title|من نحن|About us
+about.p1|منصة تخطيط الفعاليات الذكية تجمع في مكان واحد كل ما تحتاجه لتنظيم فعاليتك: منتجات للشراء والتأجير، وخدمات وقاعات وتموين، مع أدوات ذكاء اصطناعي تساعدك على التخطيط.|The Smart Event Planning platform brings everything you need to organize your event in one place: products to buy or rent, services, venues and catering, with AI tools to help you plan.
+about.p2|هذا مشروع تدريبي، والبيانات المعروضة تجريبية، والدفع وهمي بالكامل.|This is a training project; all data is demo data and payments are fully simulated.
+about.f1|منتجات وتأجير|Products & rentals
+about.f1t|اشترِ أو استأجر المعدات بتواريخ محددة مع حساب التوفر لحظيًا.|Buy or rent equipment for specific dates with live availability.
+about.f2|خدمات وقاعات|Services & venues
+about.f2t|احجز المصورين والقاعات والتموين بمواعيد وسعات واضحة.|Book photographers, venues and catering with clear slots and capacities.
+about.f3|تخطيط ذكي|Smart planning
+about.f3t|أدوات ذكاء اصطناعي تعمل محليًا لتصميم الفعالية وتقدير الميزانية.|Locally-run AI tools to design your event and plan the budget.
+account.invalid|الحساب غير صالح|Invalid account
+account.pendingTitle|حسابك قيد المراجعة|Your account is pending review
+account.pendingText|سيتم إشعارك فور موافقة الإدارة على حسابك.|You will be notified once an admin approves your account.
+account.suspendedTitle|حسابك معلّق|Your account is suspended
+account.suspendedText|لا يمكنك استخدام المنصة حاليًا. تواصل مع الإدارة.|You cannot use the platform right now. Please contact the admin.
+address.title|عناويني|My addresses
+address.add|إضافة عنوان|Add address
+address.edit|تعديل العنوان|Edit address
+address.label|التسمية (مثل: البيت)|Label (e.g. Home)
+address.street|الشارع|Street
+address.details|تفاصيل إضافية|Additional details
+address.none|لا توجد عناوين محفوظة|No saved addresses
+admin.users|المستخدمون|Users
+admin.businesses|الشركات والمزوّدون|Companies & providers
+admin.services|الخدمات والقاعات|Services & venues
+admin.categories|التصنيفات|Categories
+admin.orders|الطلبات والتأجيرات|Orders & rentals
+admin.reports|التقارير والتحليلات|Reports & analytics
+admin.moderation|التعليقات والتقييمات|Comments & reviews
+admin.approve|موافقة|Approve
+admin.suspend|تعليق|Suspend
+admin.review|مراجعة|Review
+admin.reviews|التقييمات|Reviews
+admin.comments|التعليقات|Comments
+admin.pendingBusinesses|حسابات بانتظار الموافقة|Accounts awaiting approval
+admin.pendingNote|يوجد {{n}} حساب تجاري بانتظار موافقتك.|{{n}} business account(s) are awaiting your approval.
+admin.usersByRole|المستخدمون حسب الدور|Users by role
+admin.byKind|الطلبات حسب النوع|Requests by type
+admin.topBusinesses|أعلى الأنشطة إيرادًا|Top businesses by revenue
+ai.hub.title|مركز أدوات الذكاء الاصطناعي|AI tools hub
+ai.hub.subtitle|اختر الأداة التي تناسب مرحلة تخطيطك.|Pick the tool that fits your planning stage.
+ai.localNote|تعمل هذه الأدوات عبر نموذج محلي (Ollama). النموذج يقترح فقط، والأسعار والتوفر تأتي من بيانات المنصة الحقيقية.|These tools run on a local model (Ollama). The model only suggests; prices and availability come from real platform data.
+ai.failed|تعذّر الاتصال بالنموذج المحلي. تأكد أن Ollama يعمل ثم أعد المحاولة.|Could not reach the local model. Make sure Ollama is running and try again.
+ai.error|حدث خطأ، حاول مجددًا.|Something went wrong, please try again.
+ai.generate|توليد|Generate
+ai.pickImage|اختيار صورة|Choose image
+ai.designer.title|مصمم الفعالية ومحسّن التوزيع|Event designer & layout optimizer
+ai.designer.desc|صف فعاليتك ليقترح مناطق وتجهيزات من منتجات حقيقية.|Describe your event to get zones and gear from real products.
+ai.designer.tabDesign|تصميم الفعالية|Event design
+ai.designer.tabLayout|توزيع القاعة|Room layout
+ai.designer.saveToEvent|حفظ كاحتياجات في الفعالية|Save as requirements in event
+ai.layout.width|عرض القاعة (م)|Room width (m)
+ai.layout.length|طول القاعة (م)|Room length (m)
+ai.layout.style|نمط التوزيع|Layout style
+ai.layout.theater|مسرح|Theater
+ai.layout.banquet|طاولات مستديرة|Banquet
+ai.layout.classroom|صفّي|Classroom
+ai.layout.cocktail|حفل وقوف|Cocktail
+ai.roomScanner.title|ماسح القاعة|Room scanner
+ai.roomScanner.desc|صوّر القاعة ليقترح الذكاء الاصطناعي أماكن وضع التجهيزات فوق الصورة.|Photograph the room and the AI will suggest where to place items on the image.
+ai.roomScanner.scan|تحليل الصورة|Analyze photo
+ai.roomScanner.before|قبل|Before
+ai.roomScanner.after|بعد (مقترح)|After (suggested)
+ai.budget.title|مخطط الميزانية|Budget planner
+ai.visualSearch.title|البحث بالصورة|Visual search
+ai.visualSearch.search|ابحث عن منتجات مشابهة|Find similar products
+ai.rentOrBuy.title|مستشار الشراء أو التأجير|Rent or buy advisor
+ai.rentOrBuy.product|المنتج|Product
+ai.rentOrBuy.days|عدد أيام كل تأجير|Days per rental
+ai.rentOrBuy.times|عدد مرات الاستخدام|Number of uses
+ai.rentOrBuy.compare|قارن|Compare
+ai.rentOrBuy.rentTotal|إجمالي التأجير|Total if renting
+ai.rentOrBuy.buyTotal|تكلفة الشراء|Cost to buy
+ai.rentOrBuy.breakEven|نقطة التعادل (مرات)|Break-even (uses)
+ai.rentOrBuy.verdict.rent|الأفضل: التأجير|Better to rent
+ai.rentOrBuy.verdict.buy|الأفضل: الشراء|Better to buy
+ai.verdict.rent|الأفضل: التأجير|Better to rent
+ai.verdict.buy|الأفضل: الشراء|Better to buy
+ai.contract.title|محلل العقود والعروض|Contract & quote analyzer
+ai.contract.desc|الصق نص العقد أو العرض ليميّز البنود المهمة والتكاليف المخفية.|Paste a contract or quote to highlight key clauses and hidden costs.
+ai.contract.text|نص العقد أو العرض|Contract or quote text
+ai.contract.analyze|تحليل|Analyze
+ai.contract.clauses|البنود المهمة|Key clauses
+ai.contract.hidden|تكاليف محتملة مخفية|Possible hidden costs
+ai.analyzer.title|الجدوى والمخاطر والاستدامة|Feasibility, risks & sustainability
+ai.analyzer.feasibility|الجدوى|Feasibility
+ai.analyzer.risks|المخاطر|Risks
+ai.analyzer.sustainability|الاستدامة|Sustainability
+ai.analyzer.challenges|التحديات|Challenges
+ai.analyzer.missing|موارد ناقصة|Missing resources
+ai.analyzer.addTasks|إضافة كمهام للفعالية|Add as event tasks
+ai.assistant|المساعد الذكي|AI assistant
+ai.shop|مساعد التسوق|Shopping assistant
+ai.support|دعم العملاء|Customer support
+ai.recommend|توصية المعدات|Equipment advisor
+ai.smartCompare|مقارنة ذكية|Smart compare
+ai.rentOrBuy|شراء أم تأجير؟|Rent or buy?
+ai.inspectCondition|فحص الحالة بالصورة|Inspect condition by photo
+ai.conditionResult|الحالة المقترحة|Suggested condition
+ai.placeholder|اكتب رسالتك...|Type your message...
+ai.hint.shop|اسألني عن منتجات تناسب فعاليتك وميزانيتك.|Ask me about products that fit your event and budget.
+ai.hint.support|اسألني عن كيفية استخدام المنصة.|Ask me how to use the platform.
+ai.hint.recommend|صف احتياجك وسأقترح معدات متوفرة.|Describe your need and I will suggest available gear.
+ai.openPage|فتح الصفحة|Open page
+ai.best|الأفضل|Best
+ai.rankingNote|الترتيب محسوب من السعر والتقييم، والنموذج يشرحه فقط.|Ranking is computed from price and rating; the model only explains it.
+ai.availability|مساعد التوفر|Availability assistant
+ai.availabilityHint|الكمية غير متوفرة كاملة. اقترح تقسيمها.|Full quantity isn't available. Suggest a split.
+ai.suggestSplit|اقتراح تقسيم|Suggest a split
+ai.addSplit|إضافة المقترح للسلة|Add suggestion to cart
+ai.missing|ينقص {{n}} قطعة|{{n}} short
+ai.days|أيام|days
+ai.times|مرات|times
+ai.buyTotal|تكلفة الشراء|Buy cost
+ai.rentTotal|تكلفة التأجير|Rental cost
+auth.loginTitle|تسجيل الدخول|Sign in
+auth.registerTitle|إنشاء حساب|Create account
+auth.loginToShop|سجّل الدخول للمتابعة|Sign in to continue
+auth.email|البريد الإلكتروني|Email
+auth.password|كلمة المرور|Password
+auth.confirmPassword|تأكيد كلمة المرور|Confirm password
+auth.fullName|الاسم الكامل|Full name
+auth.phone|رقم الهاتف|Phone
+auth.accountType|نوع الحساب|Account type
+auth.emailLogin|الدخول بالبريد|Sign in with email
+auth.faceLogin|الدخول بالوجه|Sign in with face
+auth.useEmail|استخدام البريد وكلمة المرور|Use email and password
+auth.noAccount|ليس لديك حساب؟|No account yet?
+auth.recognizing|جارٍ التعرف على الوجه...|Recognizing face...
+auth.faceHint|وجّه وجهك نحو الكاميرا ثم التقط صورة.|Face the camera and capture a photo.
+auth.captureFirst|التقط صورة أولًا|Capture a photo first
+auth.faceFailed|فشل الدخول بالوجه، استخدم البريد وكلمة المرور.|Face sign-in failed; use email and password.
+auth.faceNotRecognized|لم يتم التعرف على الوجه|Face not recognized
+auth.faceEnrollFailed|تعذّر تسجيل الوجه، يمكنك إنشاء الحساب بدونه.|Could not enroll your face; you can create the account without it.
+auth.faceCount|يجب أن تحتوي الصورة على وجه واحد فقط|The photo must contain exactly one face
+auth.registerFaceHint|اختياري: سجّل وجهك لتسجّل الدخول به لاحقًا.|Optional: enroll your face to sign in with it later.
+auth.createWithFace|إنشاء الحساب مع الوجه|Create account with face
+auth.createWithoutFace|إنشاء الحساب بدون وجه|Create account without face
+auth.stepAccount|بيانات الحساب|Account
+auth.stepBusiness|بيانات النشاط|Business
+auth.stepFace|الوجه|Face
+auth.registered|تم إنشاء الحساب|Account created
+auth.pendingNote|حسابك التجاري يحتاج موافقة الإدارة قبل استخدام اللوحة.|Business accounts need admin approval before using the dashboard.
+biz.revenue|الإيراد|Revenue
+biz.pending|طلبات بانتظار الرد|Pending requests
+biz.active|طلبات نشطة|Active requests
+biz.quality|درجة الجودة|Quality score
+biz.qualityDetails|تفاصيل الجودة|Quality details
+biz.avgRating|متوسط التقييم|Average rating
+biz.completedRate|نسبة المكتمل|Completion rate
+biz.rejectRate|نسبة الرفض|Rejection rate
+biz.revenueByMonth|الإيراد الشهري|Monthly revenue
+biz.byStatus|الطلبات حسب الحالة|Requests by status
+booking.form|نموذج الحجز|Booking form
+booking.event|الفعالية|Event
+booking.date|التاريخ|Date
+booking.guests|عدد الضيوف|Guests
+booking.hours|عدد الساعات|Hours
+booking.location|موقع الفعالية|Event location
+booking.notes|ملاحظات|Notes
+booking.pickSlot|اختر الوقت|Pick a time
+booking.pickHint|اضغط وقت البداية ثم وقت النهاية.|Click the start time, then the end time.
+booking.workingDays|أيام العمل|Working days
+booking.send|إرسال طلب الحجز|Send booking request
+booking.sent|تم إرسال طلب الحجز|Booking request sent
+booking.noPaymentNow|لا يوجد دفع الآن؛ الدفع بعد موافقة المزوّد.|No payment now; you pay after the provider approves.
+booking.bookNow.service|احجز الخدمة|Book the service
+booking.bookNow.venue|احجز القاعة|Book the venue
+booking.bookNow.catering|اطلب التموين|Order catering
+business.profile|ملف النشاط|Business profile
+business.name|اسم النشاط|Business name
+business.logo|الشعار|Logo
+business.cover|صورة الغلاف|Cover image
+business.description|الوصف|Description
+business.city|المدينة|City
+business.location|الموقع|Location
+business.website|الموقع الإلكتروني|Website
+business.coveredAreas|المناطق المغطاة|Covered areas
+business.gallery|معرض الصور|Gallery
+business.items|المنتجات والخدمات|Products & services
+business.listTitle|الشركات والمزوّدون|Companies & providers
+business.quality|درجة الجودة|Quality score
+business.invalid|النشاط غير موجود|Business not found
+camera.capture|التقاط|Capture
+camera.retake|إعادة|Retake
+camera.fromFile|من ملف|From file
+camera.unavailable|الكاميرا غير متاحة، يمكنك رفع صورة من ملف.|Camera unavailable; you can upload an image file.
+cart.title|سلة التسوق|Shopping cart
+cart.empty|إفراغ السلة|Clear cart
+cart.emptyMsg|السلة فارغة|Your cart is empty
+cart.checkout|إتمام الطلب|Checkout
+cart.addBuy|أضف للسلة (شراء)|Add to cart (buy)
+cart.addRent|أضف للسلة (تأجير)|Add to cart (rent)
+cart.added|أُضيف إلى السلة|Added to cart
+cart.buyTotal|مجموع الشراء|Purchase subtotal
+cart.rentTotal|مجموع التأجير (مع التأمين)|Rental subtotal (with deposit)
+cart.splitNote|سيُقسَّم الطلب تلقائيًا إلى طلب لكل شركة، وكل تأجير طلب مستقل.|Your order is split per company, and each rental becomes its own request.
+cart.mode.buy|شراء|Buy
+cart.mode.rent|تأجير|Rent
+catalog.noResults|لا نتائج مطابقة|No matching results
+catalog.viewProduct|عرض المنتج|View product
+category.nameAr|الاسم بالعربية|Arabic name
+category.nameEn|الاسم بالإنجليزية|English name
+category.appliesTo|ينطبق على|Applies to
+category.icon|الأيقونة|Icon
+category.product|منتجات|Products
+category.inUse|لا يمكن حذف تصنيف مستخدم|Cannot delete a category in use
+checkout.title|إتمام الطلب|Checkout
+checkout.address|عنوان التوصيل|Delivery address
+checkout.noAddress|لا توجد عناوين محفوظة.|No saved addresses.
+checkout.event|ربط بفعالية (اختياري)|Link to an event (optional)
+checkout.review|مراجعة الطلبات|Review requests
+checkout.noPayment|لا يوجد دفع الآن. يرسل الطلب لمالك المنتج، وتدفع بعد موافقته.|No payment now. The request goes to the owner and you pay after approval.
+checkout.submit|إرسال الطلبات|Submit requests
+checkout.unavailable|إحدى الكميات لم تعد متوفرة|One of the quantities is no longer available
+checkout.will.order|سيُنشأ طلب شراء|A purchase order will be created
+checkout.will.rental|سيُنشأ طلب تأجير|A rental request will be created
+comment.title|التعليقات|Comments
+comment.write|اكتب تعليقًا...|Write a comment...
+comment.post|نشر|Post
+comment.reply|رد|Reply
+comment.none|لا توجد تعليقات بعد|No comments yet
+comment.loginToWrite|سجّل الدخول لتكتب تعليقًا|Sign in to write a comment
+common.active|فعّال|Active
+common.add|إضافة|Add
+common.all|الكل|All
+common.back|رجوع|Back
+common.cancel|إلغاء|Cancel
+common.category|التصنيف|Category
+common.clear|مسح|Clear
+common.commaSeparated|افصل بفاصلة|Comma separated
+common.compare|مقارنة|Compare
+common.confirm|تأكيد|Confirm
+common.date|التاريخ|Date
+common.delete|حذف|Delete
+common.description|الوصف|Description
+common.details|التفاصيل|Details
+common.edit|تعديل|Edit
+common.empty|لا توجد بيانات|No data
+common.filters|التصفية|Filters
+common.image|الصورة|Image
+common.max|الأعلى|Max
+common.min|الأدنى|Min
+common.name|الاسم|Name
+common.next|التالي|Next
+common.noData|لا توجد بيانات كافية|Not enough data
+common.noResults|لا نتائج|No results
+common.none|بدون|None
+common.notFound|الصفحة غير موجودة|Page not found
+common.persons|أشخاص|persons
+common.price|السعر|Price
+common.quantity|الكمية|Quantity
+common.remove|إزالة|Remove
+common.reset|إعادة ضبط|Reset
+common.results|نتيجة|results
+common.role|الدور|Role
+common.save|حفظ|Save
+common.saved|تم الحفظ|Saved
+common.search|بحث|Search
+common.sort|الترتيب|Sort
+common.status|الحالة|Status
+common.total|الإجمالي|Total
+common.unsavedWarning|لديك تغييرات غير محفوظة. هل تريد المغادرة؟|You have unsaved changes. Leave anyway?
+common.viewAll|عرض الكل|View all
+common.wishlist|المفضلة|Wishlist
+compare.title|مقارنة المنتجات|Compare products
+compare.added|أُضيف للمقارنة|Added to compare
+compare.max|الحد الأقصى 4 منتجات|Maximum 4 products
+compare.open|فتح المقارنة|Open comparison
+compare.pickTwo|اختر منتجين على الأقل|Pick at least two products
+compare.selected|المنتجات المختارة|Selected products
+condition.notes|ملاحظات الحالة|Condition notes
+condition.New|جديد|New
+condition.Excellent|ممتاز|Excellent
+condition.Good|جيد|Good
+condition.Fair|مقبول|Fair
+contact.title|تواصل معنا|Contact us
+contact.name|الاسم|Name
+contact.message|الرسالة|Message
+contact.send|إرسال|Send
+contact.sent|شكرًا، تم استلام رسالتك (تجريبي).|Thanks, your message was received (demo).
+contact.faq|الأسئلة الشائعة|FAQ
+contract.title|عقد التأجير|Rental contract
+contract.create|إنشاء العقد|Create contract
+contract.defaultTerms|يلتزم المستأجر بإعادة المعدات بالحالة التي استلمها بها في التاريخ المتفق عليه. يُخصم من التأمين أي تلف أو نقص.|The renter must return the equipment in the condition received by the agreed date. Any damage or loss is deducted from the deposit.
+contract.sign|توقيع|Sign
+contract.signHere|وقّع هنا|Sign here
+contract.signed|تم التوقيع|Signed
+contract.signedAt|وقت التوقيع|Signed at
+contract.customerSignature|توقيع العميل|Customer signature
+contract.companySignature|توقيع الشركة|Company signature
+cost.summary|ملخص التكلفة|Cost summary
+cost.items|الأصناف|Items
+cost.delivery|رسوم التوصيل|Delivery fee
+cost.deposit|التأمين (مسترد)|Deposit (refundable)
+cost.rental|تكلفة التأجير|Rental cost
+cost.booking|تكلفة الحجز|Booking cost
+cost.total|الإجمالي|Total
+cost.unit|سعر الوحدة|Unit price
+dash.home|الرئيسية|Home
+dash.products|المنتجات|Products
+dash.orders|طلبات الشراء|Purchase orders
+dash.rentals|التأجيرات|Rentals
+dash.inventory|المخزون|Inventory
+dash.calendar|التقويم|Calendar
+dash.packages|الباقات|Packages
+dash.rfqs|عروض الأسعار|Quote requests
+dash.reports|التقارير|Reports
+dash.profile|ملف النشاط|Business profile
+dash.services|الخدمات|Services
+dash.bookings|الحجوزات|Bookings
+dialog.approveTitle|الموافقة على الطلب|Approve request
+dialog.approveHint|سيُشعَر العميل ويدفع خلال المهلة التالية.|The customer is notified and must pay within this window.
+dialog.deadlineHours|مهلة الدفع (ساعات)|Payment window (hours)
+dialog.rejectTitle|رفض الطلب|Reject request
+dialog.rejectReason|سبب الرفض|Rejection reason
+ai.analyze|تحليل ذكي|AI analysis
+app.name|منصة الفعاليات الذكية|Smart Events

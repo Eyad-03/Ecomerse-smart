@@ -1,0 +1,57 @@
+{
+  "name": "smart-events",
+  "version": "0.0.0",
+  "scripts": {
+    "ng": "ng",
+    "start": "ng serve",
+    "build": "ng build",
+    "watch": "ng build --watch --configuration development",
+    "test": "ng test",
+    "start:emulator": "ng serve --configuration emulator",
+    "emulators": "npx firebase-tools emulators:start --only auth,firestore --project demo-smart",
+    "i18n": "python3 scripts/build-i18n.py",
+    "i18n:check": "python3 scripts/check-i18n.py"
+  },
+  "private": true,
+  "packageManager": "npm@10.9.9",
+  "dependencies": {
+    "@angular/cdk": "22.3.2",
+    "@angular/common": "^22.3.0",
+    "@angular/compiler": "^22.3.0",
+    "@angular/core": "^22.3.0",
+    "@angular/fire": "22.0.0",
+    "@angular/forms": "^22.3.0",
+    "@angular/material": "22.3.2",
+    "@angular/platform-browser": "^22.3.0",
+    "@angular/router": "^22.3.0",
+    "@fontsource/cairo": "5.3.1",
+    "@fullcalendar/angular": "7.1.5",
+    "@imgly/background-removal": "1.7.0",
+    "@ngx-translate/core": "18.1.0",
+    "@ngx-translate/http-loader": "18.1.0",
+    "chart.js": "4.6.3",
+    "firebase": "12.19.0",
+    "fullcalendar": "7.1.5",
+    "jspdf": "4.2.1",
+    "jspdf-autotable": "5.0.9",
+    "material-icons": "1.13.14",
+    "ng2-charts": "11.0.0",
+    "rxjs": "~7.8.0",
+    "signature_pad": "5.1.9",
+    "temporal-polyfill": "1.0.9",
+    "tslib": "^2.3.0",
+    "xlsx": "0.18.5"
+  },
+  "devDependencies": {
+    "@angular/build": "^22.3.0",
+    "@angular/cli": "^22.3.0",
+    "@angular/compiler-cli": "^22.3.0",
+    "jsdom": "^31.0.0",
+    "prettier": "^3.8.1",
+    "typescript": "~6.0.2",
+    "vitest": "^5.0.0"
+  },
+  "overrides": {
+    "@firebase/app": "0.16.7"
+  }
+}

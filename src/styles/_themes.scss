@@ -1,0 +1,11 @@
+// متغيرات الألوان للوضعين المضيء والداكن. لا يُكتب لون مباشر في أي مكوّن.
+:root {
+  --bg: #ffffff; --surface: #f6f7f9; --surface-2: #eceef2; --text: #1d1f23; --muted: #6b7078;
+  --primary: #5b3cc4; --on-primary: #ffffff; --success: #1f9d55; --warning: #d98a00; --danger: #d64545; --info: #2f7de1;
+  --border: #dfe2e8; --shadow: 0 1px 3px rgba(20, 20, 40, .08), 0 4px 14px rgba(20, 20, 40, .06);
+}
+:root.dark {
+  --bg: #121317; --surface: #1c1e24; --surface-2: #272a32; --text: #eceef2; --muted: #9aa0aa;
+  --primary: #9b85ff; --on-primary: #14102a; --success: #45c37b; --warning: #f0b23c; --danger: #f07070; --info: #6aa8f5;
+  --border: #323640; --shadow: 0 1px 3px rgba(0, 0, 0, .4), 0 4px 14px rgba(0, 0, 0, .3);
+}

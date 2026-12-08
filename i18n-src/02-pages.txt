@@ -1,0 +1,495 @@
+events.title|فعالياتي|My events
+events.new|فعالية جديدة|New event
+events.edit|تعديل الفعالية|Edit event
+events.list|قائمة|List
+events.calendar|تقويم|Calendar
+events.none|لا توجد فعاليات بعد|No events yet
+events.shared|مُشاركة معك|Shared with you
+events.name|اسم الفعالية|Event name
+events.typeLabel|نوع الفعالية|Event type
+events.date|التاريخ|Date
+events.startTime|وقت البداية|Start time
+events.endTime|وقت النهاية|End time
+events.location|الموقع|Location
+events.attendees|عدد الحضور|Attendees
+events.budget|الميزانية|Budget
+events.venueImage|صورة القاعة (اختياري)|Venue image (optional)
+events.details|التفاصيل|Details
+events.quick|ملخص سريع|Quick summary
+events.requirementsCount|الاحتياجات|Requirements
+events.tasksCount|المهام المنجزة|Tasks done
+events.requestsCount|الطلبات المرتبطة|Linked requests
+events.team|الفريق|Team
+events.viewerOnly|لديك صلاحية المشاهدة فقط.|You have view-only access.
+events.tab.overview|نظرة عامة|Overview
+events.tab.requirements|الاحتياجات|Requirements
+events.tab.team|المهام والفريق|Tasks & team
+events.tab.schedule|الجدول الزمني|Schedule
+events.tab.budget|الميزانية|Budget
+events.tab.report|التقرير|Report
+events.type.Wedding|زفاف|Wedding
+events.type.Conference|مؤتمر|Conference
+events.type.Exhibition|معرض|Exhibition
+events.type.Birthday|عيد ميلاد|Birthday
+events.type.Graduation|تخرج|Graduation
+events.type.Other|أخرى|Other
+events.reqTitle|الاحتياج|Requirement
+events.noRequirements|لا توجد احتياجات بعد|No requirements yet
+events.viewLinked|عرض الطلب|View request
+events.find|ابحث|Find
+events.link|ربط بطلب|Link to request
+events.noRequests|لا توجد طلبات لربطها|No requests to link
+events.markDone|تم|Mark done
+events.tasks|المهام|Tasks
+events.taskTitle|عنوان المهمة|Task title
+events.assignee|المسؤول|Assignee
+events.due|الموعد|Due
+events.noTasks|لا توجد مهام|No tasks
+events.editor|محرّر|Editor
+events.viewer|مشاهد|Viewer
+events.noTeam|لا يوجد أعضاء بعد|No members yet
+events.generateSchedule|توليد جدول بالذكاء الاصطناعي|Generate schedule with AI
+events.from|من|From
+events.to|إلى|To
+events.item|البند|Item
+events.speaker|المتحدث|Speaker
+events.noSchedule|لا يوجد جدول بعد|No schedule yet
+events.planned|المخطط|Planned
+events.spent|المصروف|Spent
+events.remaining|المتبقي|Remaining
+events.byLine|التكلفة حسب الطلب|Cost by request
+events.aiBudget|توزيع الميزانية الذكي|Smart budget plan
+events.suggest|اقتراح|Suggest
+events.noBudgetPlan|لم يُحفظ توزيع بعد|No plan saved yet
+events.linkedRequests|الطلبات المرتبطة|Linked requests
+events.report|تقرير ما بعد الفعالية|Post-event report
+events.variance|الفرق|Variance
+events.plannedVsActual|المخطط مقابل الفعلي|Planned vs actual
+events.requirementsDone|الاحتياجات المنجزة|Requirements done
+events.tasksDone|المهام المنجزة|Tasks done
+events.vendors|المورّدون|Vendors
+filter.search|بحث|Search
+filter.category|التصنيف|Category
+filter.offer|نوع العرض|Offer type
+filter.price|السعر|Price
+filter.priceMax|السعر الأعلى|Max price
+filter.company|الشركة|Company
+filter.provider|المزوّد|Provider
+filter.condition|الحالة|Condition
+filter.rating|التقييم|Rating
+filter.area|المنطقة|Area
+filter.minGuests|أقل سعة|Min capacity
+footer.tagline|منصتك لتخطيط الفعاليات|Your event planning platform
+footer.links|روابط|Links
+footer.contact|تواصل|Contact
+footer.training|مشروع تدريبي — البيانات والدفع تجريبية|Training project — demo data and payments
+home.title|خطّط فعاليتك بذكاء|Plan your event smartly
+home.subtitle|منتجات وخدمات وقاعات وتموين وأدوات ذكاء اصطناعي في مكان واحد.|Products, services, venues, catering and AI tools in one place.
+home.browseProducts|تصفح المنتجات|Browse products
+home.browseVenues|تصفح القاعات|Browse venues
+home.categories|التصنيفات|Categories
+home.featuredProducts|منتجات مميزة|Featured products
+home.featuredServices|خدمات مميزة|Featured services
+home.packages|باقات جاهزة|Ready packages
+home.aiTools|أدوات الذكاء الاصطناعي|AI tools
+inventory.note|الأرقام محسوبة من الطلبات النشطة اليوم.|Figures are computed from today's active requests.
+inventory.sold|المباع|Sold
+inventory.rentedNow|مؤجّر الآن|Rented now
+inventory.availableSale|متاح للبيع|Available to sell
+inventory.availableToday|متاح للتأجير اليوم|Available to rent today
+inventory.available|المتاح|Available
+nav.home|الرئيسية|Home
+nav.products|المنتجات|Products
+nav.services|الخدمات|Services
+nav.venues|القاعات|Venues
+nav.catering|التموين|Catering
+nav.packages|الباقات|Packages
+nav.businesses|الشركات|Businesses
+nav.about|من نحن|About
+nav.contact|تواصل معنا|Contact
+nav.ai|الذكاء الاصطناعي|AI tools
+nav.cart|السلة|Cart
+nav.events|فعالياتي|My events
+nav.rfqs|عروض الأسعار|Quotes
+nav.wishlist|المفضلة|Wishlist
+nav.myOrders|طلباتي|My orders
+nav.myRentals|تأجيراتي|My rentals
+nav.myBookings|حجوزاتي|My bookings
+nav.notifications|الإشعارات|Notifications
+nav.profile|ملفي الشخصي|My profile
+nav.dashboard|لوحة التحكم|Dashboard
+nav.login|دخول|Sign in
+nav.register|حساب جديد|Sign up
+nav.logout|خروج|Sign out
+nav.search|ابحث...|Search...
+nav.theme|المظهر|Theme
+nav.site|الموقع|Site
+notifications.title|الإشعارات|Notifications
+notifications.all|الكل|All
+notifications.markAll|تحديد الكل كمقروء|Mark all as read
+notifications.none|لا توجد إشعارات|No notifications
+notifications.RequestReceived.title|طلب جديد|New request
+notifications.RequestReceived.body|وصلك طلب جديد: {{name}}|You received a new request: {{name}}
+notifications.RequestApproved.title|تمت الموافقة على طلبك|Your request was approved
+notifications.RequestApproved.body|وافق المالك على {{name}}. ادفع خلال المهلة.|The owner approved {{name}}. Pay within the window.
+notifications.RequestRejected.title|تم رفض طلبك|Your request was rejected
+notifications.RequestRejected.body|تم رفض {{name}}.|{{name}} was rejected.
+notifications.PaymentDue.title|الدفع مستحق|Payment due
+notifications.PaymentDue.body|أكمل دفع {{name}} قبل انتهاء المهلة.|Complete payment for {{name}} before the window ends.
+notifications.PaymentReceived.title|تم استلام الدفع|Payment received
+notifications.PaymentReceived.body|تم دفع {{name}}.|{{name}} was paid.
+notifications.Expired.title|انتهت المهلة|Request expired
+notifications.Expired.body|انتهت مهلة دفع {{name}}.|The payment window for {{name}} expired.
+notifications.DeliveryDue.title|موعد تسليم|Delivery due
+notifications.DeliveryDue.body|حان موعد تسليم {{name}} ({{date}}).|Time to deliver {{name}} ({{date}}).
+notifications.ReturnDue.title|موعد إرجاع|Return due
+notifications.ReturnDue.body|موعد إرجاع {{name}} هو {{date}}.|{{name}} is due back on {{date}}.
+notifications.NewQuote.title|عرض سعر جديد|New quote
+notifications.NewQuote.body|وصلك عرض من {{business}} على «{{title}}».|You received a quote from {{business}} for “{{title}}”.
+notifications.QuoteAccepted.title|تم قبول عرضك|Your quote was accepted
+notifications.QuoteAccepted.body|قُبل عرضك على «{{title}}».|Your quote for “{{title}}” was accepted.
+notifications.AccountApproved.title|تمت الموافقة على حسابك|Your account is approved
+notifications.AccountApproved.body|يمكنك الآن استخدام المنصة.|You can now use the platform.
+notifications.AccountSuspended.title|تم تعليق حسابك|Your account is suspended
+notifications.AccountSuspended.body|تواصل مع الإدارة.|Please contact the admin.
+notifications.AccountPending.title|حساب تجاري جديد|New business account
+notifications.AccountPending.body|{{name}} ينتظر الموافقة.|{{name}} is awaiting approval.
+notifications.EventReminder.title|تذكير بفعالية|Event reminder
+notifications.EventReminder.body|فعالية «{{name}}» بتاريخ {{date}}.|Your event “{{name}}” is on {{date}}.
+notifications.Delivered.title|تم التسليم|Delivered
+notifications.Delivered.body|تم تسليم {{name}}.|{{name}} was delivered.
+notifications.EarlyReturnRequested.title|طلب إرجاع مبكر|Early return requested
+notifications.EarlyReturnRequested.body|طلب العميل إرجاع {{name}} مبكرًا.|The customer asked to return {{name}} early.
+notifications.Returned.title|تم الاستلام|Returned
+notifications.Returned.body|تم استلام {{name}}.|{{name}} was received back.
+notifications.Completed.title|اكتمل الطلب|Completed
+notifications.Completed.body|اكتمل {{name}}. يمكنك تقييمه الآن.|{{name}} is complete. You can now review it.
+notifications.Cancelled.title|تم الإلغاء|Cancelled
+notifications.Cancelled.body|أُلغي {{name}}.|{{name}} was cancelled.
+offer.sale|للبيع|For sale
+offer.rent|للتأجير|For rent
+offer.both|بيع وتأجير|Sale & rent
+packages.title|الباقات|Packages
+packages.none|لا توجد باقات|No packages
+packages.items|محتويات الباقة|Package contents
+packages.addToCart|أضف للسلة|Add to cart
+packages.addToEvent|أضف لفعاليتي|Add to my event
+packages.addedToEvent|أُضيفت محتويات الباقة كاحتياجات|Package items added as requirements
+packages.rentOnly|متاح للتأجير فقط، اختر التواريخ من المنتج.|Rent-only; pick dates from the product page.
+packages.requestNote|طلب الباقة يُرسل كطلبات منفصلة لكل عنصر (قرار مؤقت).|A package is requested as separate requests per item (provisional decision).
+payment.title|الدفع|Payment
+payment.mock|دفع وهمي للتدريب: لا تُدخل بيانات بطاقة حقيقية.|Simulated payment for training: do not enter a real card.
+payment.card|بطاقة|Card
+payment.wallet|محفظة|Wallet
+payment.cardNumber|رقم البطاقة|Card number
+payment.pay|ادفع|Pay
+payment.payNow|ادفع الآن|Pay now
+payment.notPayable|لا يمكن دفع هذا الطلب|This request cannot be paid
+payment.expired|انتهت مهلة الدفع|The payment window has expired
+payment.remaining|الوقت المتبقي|Time remaining
+payment.paidAt|تاريخ الدفع|Paid at
+payment.savedJod|المبالغ محفوظة بالدينار الأردني.|Amounts are stored in JOD.
+payment.successTitle|تمت عملية الدفع|Payment complete
+payment.successText|تم تأكيد طلبك.|Your request is confirmed.
+payment.viewRequest|عرض الطلب|View request
+pkg.new|باقة جديدة|New package
+pkg.none|لا توجد باقات|No packages
+pkg.aiPrompt|صف الباقة ليبنيها الذكاء الاصطناعي|Describe the package for the AI to build
+pkg.build|بناء بالذكاء الاصطناعي|Build with AI
+pkg.items|محتويات الباقة|Package items
+pkg.addItem|إضافة عنصر|Add item
+pkg.sum|مجموع الأسعار قبل الخصم|Sum before discount
+pricing.perHour|لكل ساعة|per hour
+pricing.perBooking|لكل حجز|per booking
+pricing.perPerson|لكل شخص|per person
+product.new|منتج جديد|New product
+product.edit|تعديل المنتج|Edit product
+product.aiTools|أدوات الذكاء الاصطناعي|AI tools
+product.aiHint|ارفع صورة للمنتج؛ الذكاء الاصطناعي يقترح والقرار لك.|Upload a photo; the AI suggests and you decide.
+product.fillFromPhoto|تعبئة من صورة|Fill from photo
+product.inspect|فحص الحالة|Inspect condition
+product.enhance|تحسين الصورة|Enhance image
+product.defects|عيوب مكتشفة|Detected defects
+product.offerType|نوع العرض|Offer type
+product.totalQuantity|الكمية الكلية|Total quantity
+product.condition|الحالة|Condition
+product.deliveryFee|رسوم التوصيل|Delivery fee
+product.salePrice|سعر البيع|Sale price
+product.dailyPrice|السعر اليومي|Daily price
+product.weeklyPrice|السعر الأسبوعي|Weekly price
+product.deposit|التأمين|Deposit
+product.earlyReturnFee|رسوم الإرجاع المبكر|Early return fee
+product.availableFrom|متاح من|Available from
+product.availableTo|متاح حتى|Available to
+product.rentalTerms|شروط التأجير|Rental terms
+product.keywords|كلمات مفتاحية|Keywords
+product.specs|المواصفات|Specifications
+product.priceAdvice|اقتراح سعر|Price advice
+product.market|متوسط السوق|Market average
+product.suggested|المقترح|Suggested
+product.pickCategory|اختر التصنيف أولًا|Pick a category first
+product.hasActiveRequests|لا يمكن الحذف: توجد طلبات نشطة|Cannot delete: there are active requests
+product.details|التفاصيل|Details
+product.buy|شراء|Buy
+product.rent|تأجير|Rent
+product.sale|للبيع|For sale
+product.perDay|/ يوم|/ day
+product.day|يوم|day
+product.week|أسبوع|week
+products.title|المنتجات|Products
+profile.title|ملفي الشخصي|My profile
+profile.changePassword|تغيير كلمة المرور|Change password
+profile.passwordNote|تُحدَّث كلمة المرور في حسابك وفي بيانات الدخول بالوجه.|The password is updated for your account and for face sign-in.
+rental.startDate|تاريخ البداية|Start date
+rental.endDate|تاريخ النهاية|End date
+rental.daysCount|عدد الأيام|Days
+rental.available|المتاح للفترة|Available for period
+rental.checkOut|فحص الحالة عند التسليم|Condition check at delivery
+rental.checkIn|فحص الحالة عند الإرجاع|Condition check at return
+rental.deliverTitle|تسليم المعدات|Deliver equipment
+rental.receiveTitle|استلام المعدات|Receive equipment
+rental.depositNote|التأمين يُسترد بعد فحص الإرجاع.|The deposit is refunded after the return inspection.
+rental.depositRefund|المسترد من التأمين|Deposit refunded
+rental.depositRefunded|المبلغ المسترد من التأمين|Deposit amount refunded
+rental.earlyReturn|إرجاع مبكر|Early return
+rental.earlyReturnHint|اختر تاريخ الإرجاع الجديد لحساب الرسوم والاسترداد.|Pick the new return date to compute fees and refund.
+rental.earlyApplied|تم تطبيق الإرجاع المبكر|Early return applied
+rental.earlyFee|رسوم الإرجاع المبكر|Early return fee
+rental.earlyRequestedBy|طلب إرجاع مبكر بتاريخ {{date}}|Early return requested for {{date}}
+rental.expectedRefund|الاسترداد المتوقع|Expected refund
+rental.originalCost|التكلفة الأصلية|Original cost
+rental.actualCost|التكلفة الفعلية|Actual cost
+rental.actualReturn|تاريخ الإرجاع الفعلي|Actual return date
+rental.refund|المبلغ المسترد|Refund
+rental.requestReturn|طلب الإرجاع|Request return
+rental.returnDate|تاريخ الإرجاع|Return date
+rental.unused|أيام غير مستخدمة|Unused days
+report.count|العدد|Count
+report.customer|العميل|Customer
+report.from|من|From
+report.to|إلى|To
+report.type|النوع|Type
+request.approved|تمت الموافقة|Approved
+request.cancelTitle|إلغاء الطلب|Cancel request
+request.cancelMsg|هل تريد إلغاء هذا الطلب؟|Cancel this request?
+request.cancelled|تم الإلغاء|Cancelled
+request.completeTitle|إكمال الطلب|Complete request
+request.completeMsg|تأكيد اكتمال الطلب؟|Confirm the request is complete?
+request.completed|اكتمل الطلب|Request completed
+request.deliverTitle|تسليم الطلب|Deliver
+request.deliverMsg|تأكيد التسليم؟|Confirm delivery?
+request.delivered|تم التسليم|Delivered
+request.earlyRequested|تم إرسال طلب الإرجاع المبكر|Early return request sent
+request.failed|تعذّر تنفيذ العملية|Operation failed
+request.notAvailable|الكمية لم تعد متوفرة|Quantity is no longer available
+request.rejected|تم الرفض|Rejected
+request.returned|تم استلام الإرجاع|Return received
+requests.back|رجوع|Back
+requests.info|معلومات الطلب|Request info
+requests.col.id|الرقم|ID
+requests.col.business|النشاط|Business
+requests.col.customer|العميل|Customer
+requests.col.created|تاريخ الإنشاء|Created
+requests.col.items|الأصناف|Items
+requests.col.period|الفترة|Period
+requests.col.product|المنتج|Product
+requests.col.status|الحالة|Status
+requests.col.total|الإجمالي|Total
+requests.col.when|الموعد|When
+requests.title.order|طلبات الشراء|Purchase orders
+requests.title.rental|التأجيرات|Rentals
+requests.title.booking|الحجوزات|Bookings
+requests.detail.order|طلب شراء #{{id}}|Order #{{id}}
+requests.detail.rental|تأجير #{{id}}|Rental #{{id}}
+requests.detail.booking|حجز #{{id}}|Booking #{{id}}
+action.pay|دفع|Pay
+action.cancel|إلغاء|Cancel
+action.earlyReturn|إرجاع مبكر|Early return
+action.approve|موافقة|Approve
+action.reject|رفض|Reject
+action.deliver|تسليم|Deliver
+action.receive|استلام الإرجاع|Receive return
+action.complete|إكمال|Complete
+review.title|التقييمات|Reviews
+review.mine|تقييماتي|My reviews
+review.none|لا توجد تقييمات بعد|No reviews yet
+review.rating|التقييم|Rating
+review.rateThis|قيّم هذا العنصر|Rate this item
+review.write|اكتب تقييمك|Write your review
+review.comment|تعليقك|Your comment
+review.submit|إرسال التقييم|Submit review
+review.thanks|شكرًا على تقييمك|Thanks for your review
+review.already|قيّمت هذا العنصر من قبل|You already reviewed this
+review.needCompleted|يمكنك التقييم بعد اكتمال طلب لهذا العنصر|You can review after completing a request for this item
+review.loginFirst|سجّل الدخول للتقييم|Sign in to review
+review.anonymous|مستخدم|User
+rfq.title|عروض الأسعار|Quote requests
+rfq.new|طلب عروض أسعار جديد|New quote request
+rfq.titleField|عنوان الطلب|Request title
+rfq.none|لا توجد طلبات|No requests
+rfq.deadline|آخر موعد للعروض|Offer deadline
+rfq.deadlineBeforeEvent|يجب أن يسبق آخر موعد للعروض تاريخ الفعالية|The deadline must be on or before the event date
+rfq.publish|نشر الطلب|Publish
+rfq.published|تم نشر الطلب|Request published
+rfq.quotes|العروض|Quotes
+rfq.noQuotes|لا توجد عروض بعد|No quotes yet
+rfq.analyze|تحليل العرض بالذكاء الاصطناعي|Analyze with AI
+rfq.accept|قبول العرض|Accept quote
+rfq.accepted|تم قبول العرض|Quote accepted
+rfq.awardedNote|تمت ترسية الطلب. تواصل مع المورّد لإتمام التنفيذ.|This request was awarded. Contact the vendor to proceed.
+rfq.validUntil|صالح حتى|Valid until
+rfq.open|طلبات عروض الأسعار المفتوحة|Open quote requests
+rfq.noneOpen|لا توجد طلبات مفتوحة|No open requests
+rfq.yourQuote|عرضك|Your quote
+rfq.price|السعر|Price
+rfq.details|تفاصيل العرض|Quote details
+rfq.submitQuote|إرسال العرض|Submit quote
+rfq.quoteSent|تم إرسال عرضك|Quote sent
+rfq.closed|أُغلق هذا الطلب|This request is closed
+rfq.details|تفاصيل العرض|Quote details
+role.Customer|عميل|Customer
+role.Company|شركة|Company
+role.ServiceProvider|مزوّد خدمة|Service provider
+role.Admin|مدير|Admin
+search.title|نتائج البحث|Search results
+search.hint|ابحث عن منتج أو خدمة...|Search for a product or service...
+service.new|خدمة جديدة|New service
+service.edit|تعديل الخدمة|Edit service
+service.type|النوع|Type
+service.t.service|خدمة|Service
+service.t.venue|قاعة|Venue
+service.t.catering|تموين|Catering
+service.pricingModel|نموذج التسعير|Pricing model
+service.pm.perHour|بالساعة|Per hour
+service.pm.perBooking|بالحجز|Per booking
+service.pm.perPerson|بالشخص|Per person
+service.basePrice|السعر الأساسي|Base price
+service.capacity|عدد الحجوزات المتزامنة|Concurrent bookings
+service.maxGuests|السعة (ضيوف)|Capacity (guests)
+service.minOrder|الحد الأدنى للأشخاص|Minimum persons
+service.amenities|المرافق|Amenities
+service.menu|قوائم الطعام|Menus
+service.menuItems|الأصناف|Items
+service.perPerson|للشخص|Per person
+service.tiers|الباقات الداخلية|Tiers
+service.features|المزايا|Features
+service.openTime|بداية الدوام|Opening time
+service.closeTime|نهاية الدوام|Closing time
+service.workingDays|أيام العمل|Working days
+service.paymentHours|مهلة الدفع (ساعات)|Payment window (hours)
+service.terms|شروط الحجز|Booking terms
+service.hasActiveBookings|لا يمكن الحذف: توجد حجوزات نشطة|Cannot delete: active bookings exist
+services.title.service|الخدمات|Services
+services.title.venue|القاعات|Venues
+services.title.catering|التموين|Catering
+sort.newest|الأحدث|Newest
+sort.priceAsc|السعر: الأقل أولًا|Price: low to high
+sort.priceDesc|السعر: الأعلى أولًا|Price: high to low
+sort.rating|الأعلى تقييمًا|Top rated
+submitted.title|تم إرسال طلباتك|Your requests were sent
+submitted.text|سيراجعها المالكون، وتصلك إشعارات عند الموافقة لتدفع.|Owners will review them; you'll be notified on approval so you can pay.
+submitted.continue|متابعة التسوق|Continue shopping
+submitted.kind.order|طلب شراء|Purchase order
+submitted.kind.rental|طلب تأجير|Rental request
+submitted.kind.booking|حجز|Booking
+upload.failed|فشل رفع الصورة|Image upload failed
+validation.required|هذا الحقل مطلوب|This field is required
+validation.email|بريد إلكتروني غير صالح|Invalid email
+validation.phone|رقم أردني غير صالح (07XXXXXXXX)|Invalid Jordanian number (07XXXXXXXX)
+validation.positive|يجب أن تكون القيمة أكبر من صفر|Value must be greater than zero
+validation.futureDate|يجب أن يكون التاريخ اليوم أو بعده|Date must be today or later
+validation.pastDate|لا يمكن اختيار تاريخ سابق|Past dates are not allowed
+validation.dateRange|تاريخ النهاية قبل البداية|End date is before start date
+validation.timeRange|وقت النهاية قبل البداية|End time is before start time
+validation.passwordMin|6 أحرف على الأقل|At least 6 characters
+validation.passwordMismatch|كلمتا المرور غير متطابقتين|Passwords do not match
+validation.weeklyPrice|السعر الأسبوعي يجب أن يكون أقل من 7 أضعاف اليومي|Weekly price must be less than 7× the daily price
+validation.depositRange|التأمين غير صالح|Invalid deposit
+validation.maxQuantity|الحد الأقصى المتاح {{max}}|Maximum available is {{max}}
+validation.maxGuests|الحد الأقصى للضيوف {{max}}|Maximum guests is {{max}}
+validation.minOrder|الحد الأدنى {{min}} أشخاص|Minimum is {{min}} persons
+validation.notWorkingDay|هذا اليوم خارج أيام العمل|This day is outside working days
+validation.outsideAvailability|المنتج غير متاح من {{from}} إلى {{to}}|Product only available from {{from}} to {{to}}
+validation.slotFull|هذا الوقت ممتلئ|This slot is full
+wishlist.title|المفضلة|Wishlist
+wishlist.empty|لا توجد عناصر في المفضلة|Your wishlist is empty
+wishlist.added|أُضيف للمفضلة|Added to wishlist
+wishlist.removed|أُزيل من المفضلة|Removed from wishlist
+day.0|الأحد|Sunday
+day.1|الاثنين|Monday
+day.2|الثلاثاء|Tuesday
+day.3|الأربعاء|Wednesday
+day.4|الخميس|Thursday
+day.5|الجمعة|Friday
+day.6|السبت|Saturday
+status.Pending|بانتظار الرد|Pending
+status.AwaitingPayment|بانتظار الدفع|Awaiting payment
+status.Confirmed|مؤكد|Confirmed
+status.Delivered|تم التسليم|Delivered
+status.EarlyReturnRequested|طلب إرجاع مبكر|Early return requested
+status.Returned|تم الإرجاع|Returned
+status.Completed|مكتمل|Completed
+status.Rejected|مرفوض|Rejected
+status.Expired|منتهي|Expired
+status.Cancelled|ملغي|Cancelled
+status.Approved|معتمد|Approved
+status.Suspended|معلّق|Suspended
+status.rfq.Open|مفتوح|Open
+status.rfq.Closed|مغلق|Closed
+status.rfq.Awarded|تمت الترسية|Awarded
+status.quote.Submitted|مُرسل|Submitted
+status.quote.Accepted|مقبول|Accepted
+status.quote.Rejected|مرفوض|Rejected
+status.req.Needed|مطلوب|Needed
+status.req.Linked|مرتبط|Linked
+status.req.Done|منجز|Done
+http.network|تعذّر الاتصال بالشبكة|Network error
+http.rateLimit|طلبات كثيرة، حاول لاحقًا|Too many requests, try later
+http.error|حدث خطأ في الاتصال|A connection error occurred
+firebase.unknown|حدث خطأ غير متوقع|An unexpected error occurred
+firebase.permission-denied|ليست لديك صلاحية لهذه العملية|You don't have permission for this action
+firebase.not-found|العنصر غير موجود|Item not found
+firebase.unavailable|الخدمة غير متاحة حاليًا|Service currently unavailable
+firebase.auth/invalid-credential|بيانات الدخول غير صحيحة|Invalid credentials
+firebase.auth/invalid-email|بريد إلكتروني غير صالح|Invalid email
+firebase.auth/user-not-found|المستخدم غير موجود|User not found
+firebase.auth/wrong-password|كلمة المرور غير صحيحة|Wrong password
+firebase.auth/email-already-in-use|البريد مستخدم من قبل|Email already in use
+firebase.auth/weak-password|كلمة المرور ضعيفة|Weak password
+firebase.auth/too-many-requests|محاولات كثيرة، حاول لاحقًا|Too many attempts, try later
+firebase.auth/network-request-failed|تعذّر الاتصال بالشبكة|Network error
+firebase.auth/requires-recent-login|سجّل الدخول من جديد ثم أعد المحاولة|Sign in again and retry
+firebase.app/profile-missing|ملف المستخدم غير موجود|User profile is missing
+requests.col.service|الخدمة|Service
+faq.q1|كيف أدفع؟|How do I pay?
+faq.a1|الدفع وهمي في هذا المشروع، ويظهر زر الدفع بعد موافقة المالك على طلبك.|Payment is simulated in this project; the pay button appears after the owner approves your request.
+faq.q2|لماذا لا أستطيع الدفع فورًا؟|Why can't I pay immediately?
+faq.a2|كل طلب يحتاج موافقة المالك أولًا، ثم تدفع خلال المهلة التي يحددها.|Every request needs the owner's approval first; then you pay within the window they set.
+faq.q3|ما هو التأمين في التأجير؟|What is the rental deposit?
+faq.a3|مبلغ مسترد يُدفع مع التأجير ويُعاد بعد استلام المعدات وفحصها.|A refundable amount paid with the rental, returned after the equipment is received and checked.
+faq.q4|هل يمكنني إلغاء الطلب؟|Can I cancel a request?
+faq.a4|نعم، قبل الدفع فقط (وهو معلّق أو بانتظار الدفع).|Yes, before payment only (while pending or awaiting payment).
+faq.q5|كيف أقيّم منتجًا أو خدمة؟|How do I review an item?
+faq.a5|بعد اكتمال طلبك يمكنك كتابة تقييم من صفحة العنصر.|After your request is completed you can write a review from the item page.
+requests.title.order.customer|طلبات الشراء الخاصة بي|My purchase orders
+requests.title.order.owner|طلبات الشراء الواردة|Incoming purchase orders
+requests.title.order.admin|كل طلبات الشراء|All purchase orders
+requests.title.rental.customer|تأجيراتي|My rentals
+requests.title.rental.owner|طلبات التأجير الواردة|Incoming rental requests
+requests.title.rental.admin|كل التأجيرات|All rentals
+requests.title.booking.customer|حجوزاتي|My bookings
+requests.title.booking.owner|الحجوزات الواردة|Incoming bookings
+requests.title.booking.admin|كل الحجوزات|All bookings
+ai.budget.desc|وزّع ميزانيتك على بنود الفعالية مع نصائح للتوفير.|Split your budget across event items with saving tips.
+ai.visualSearch.desc|ارفع صورة لمنتج وسنبحث عن مشابه له في المنصة.|Upload a product photo and we'll find similar items.
+ai.rentOrBuy.desc|قارن تكلفة الشراء والتأجير حسب عدد مرات الاستخدام.|Compare buy vs rent cost by number of uses.
+ai.analyzer.desc|حلّل جدوى فعاليتك ومخاطرها وخيارات الاستدامة.|Analyze your event's feasibility, risks and sustainability options.
+ai.designer.desc|صف فعاليتك ليقترح مناطق وتجهيزات من منتجات حقيقية.|Describe your event to get zones and gear from real products.
+ai.roomScanner.desc|صوّر القاعة ليقترح الذكاء الاصطناعي أماكن وضع التجهيزات فوق الصورة.|Photograph the room and the AI will suggest where to place items on the image.
+ai.contract.desc|الصق نص العقد أو العرض ليميّز البنود المهمة والتكاليف المخفية.|Paste a contract or quote to highlight key clauses and hidden costs.
+paginator.itemsPerPage|عدد العناصر في الصفحة:|Items per page:
+paginator.next|الصفحة التالية|Next page
+paginator.previous|الصفحة السابقة|Previous page
+paginator.first|الصفحة الأولى|First page
+paginator.last|الصفحة الأخيرة|Last page
+paginator.of|من|of

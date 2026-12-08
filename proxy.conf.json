@@ -1,0 +1,8 @@
+{
+  "/facepp": {
+    "target": "https://api-us.faceplusplus.com",
+    "secure": true,
+    "changeOrigin": true,
+    "pathRewrite": { "^/facepp": "" }
+  }
+}
